@@ -1,0 +1,41 @@
+Aarav Mehta
+aarav.mehta@example.com | +91 98765 43210 | Chandigarh, India | github.com/aarav-mehta | linkedin.com/in/aarav-mehta
+
+SUMMARY
+Computer science undergraduate interested in building web applications and machine learning features. Comfortable with Python, React and SQL, and looking for an entry-level software role.
+
+EDUCATION
+B.E. Computer Science (AI & ML), Sample University, Chandigarh | 2023 - 2027
+CGPA: 8.4 / 10. Coursework: Database Management Systems, Data Structures, Machine Learning, Computer Networks
+
+EXPERIENCE
+Software Development Intern | BrightPath Labs | Jun 2025 - Aug 2025
+- Worked on a Flask REST API for an internal inventory tool using Python and MySQL
+- Responsible for writing unit tests with pytest for the order module
+- Built a React dashboard that displays stock levels and reduced manual spreadsheet updates by 40%
+- Helped debug slow SQL queries and added two indexes
+- Used Git and GitHub pull requests to collaborate with a team of four developers
+
+PROJECTS
+Campus Placement Predictor | Python, scikit-learn, Pandas
+- Trained logistic regression and random forest models on 1,200 student records to predict placement outcomes
+- Achieved 84% accuracy on a held-out test set and visualised feature importance with Matplotlib
+- Wrote a short report explaining the data cleaning steps and model limitations
+
+Expense Tracker Web App | React, JavaScript, Flask, MySQL
+- Developed a full-stack expense tracker with login, category charts and CSV export
+- Designed a normalized MySQL schema with five tables
+- Deployed the frontend on Netlify and the API on a free hosting tier
+
+Movie Recommender | Python, NumPy, Pandas
+- Created a content-based recommender using TF-IDF and cosine similarity
+- Made a simple command-line interface for searching titles
+
+SKILLS
+Languages: Python, JavaScript, SQL, C++
+Frameworks: React, Flask, Tailwind CSS
+Data & ML: scikit-learn, Pandas, NumPy, Matplotlib
+Tools: Git, GitHub, Postman, Linux
+
+CERTIFICATIONS
+Machine Learning Specialization (online course)

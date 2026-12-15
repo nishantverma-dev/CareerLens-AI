@@ -1,0 +1,902 @@
+{
+ "id": "sample-report",
+ "created_at": "2026-01-01T00:00:00+00:00",
+ "mode": "demo",
+ "model": null,
+ "candidate_name": "Aarav Mehta",
+ "target_role": "Junior AI Full-Stack Engineer",
+ "overall_score": 56,
+ "verdict": "Moderate match",
+ "summary": "Aarav Mehta is a moderate match for Junior AI Full-Stack Engineer with a score of 56/100. It shows 7 of 18 skills from the job description (7 of 14 required). The biggest gaps are AWS, CI/CD, Docker.",
+ "score_breakdown": {
+  "skills": 55,
+  "keywords": 42,
+  "experience": 50,
+  "education": 100,
+  "impact": 72
+ },
+ "skills": [
+  {
+   "name": "Git",
+   "category": "Tools",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "aarav.mehta@example.com | +91 98765 43210 | Chandigarh, India | github.com/aarav-mehta | linkedin.com/in/aarav-mehta",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "Machine Learning",
+   "category": "Data & ML",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "Computer science undergraduate interested in building web applications and machine learning features. Comfortable with Python, React and SQ\u2026",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "Python",
+   "category": "Languages",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "Computer science undergraduate interested in building web applications and machine learning features. Comfortable with Python, React and SQ\u2026",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "REST APIs",
+   "category": "Backend",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "Worked on a Flask REST API for an internal inventory tool using Python and MySQL",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "React",
+   "category": "Frontend",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "Computer science undergraduate interested in building web applications and machine learning features. Comfortable with Python, React and SQ\u2026",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "SQL",
+   "category": "Databases",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "Computer science undergraduate interested in building web applications and machine learning features. Comfortable with Python, React and SQ\u2026",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "Teamwork",
+   "category": "Soft Skills",
+   "importance": "required",
+   "status": "matched",
+   "evidence": "Used Git and GitHub pull requests to collaborate with a team of four developers",
+   "related_found": [],
+   "demonstrated": true,
+   "score_gain": 0.0
+  },
+  {
+   "name": "FastAPI",
+   "category": "Backend",
+   "importance": "required",
+   "status": "partial",
+   "evidence": "Worked on a Flask REST API for an internal inventory tool using Python and MySQL",
+   "related_found": [
+    "Flask"
+   ],
+   "demonstrated": false,
+   "score_gain": 1.7
+  },
+  {
+   "name": "PostgreSQL",
+   "category": "Databases",
+   "importance": "required",
+   "status": "partial",
+   "evidence": "Worked on a Flask REST API for an internal inventory tool using Python and MySQL",
+   "related_found": [
+    "MySQL",
+    "SQL"
+   ],
+   "demonstrated": false,
+   "score_gain": 1.7
+  },
+  {
+   "name": "TypeScript",
+   "category": "Languages",
+   "importance": "required",
+   "status": "partial",
+   "evidence": "Expense Tracker Web App | React, JavaScript, Flask, MySQL",
+   "related_found": [
+    "JavaScript"
+   ],
+   "demonstrated": false,
+   "score_gain": 1.7
+  },
+  {
+   "name": "LLMs & GenAI",
+   "category": "Data & ML",
+   "importance": "preferred",
+   "status": "partial",
+   "evidence": "Computer science undergraduate interested in building web applications and machine learning features. Comfortable with Python, React and SQ\u2026",
+   "related_found": [
+    "Machine Learning"
+   ],
+   "demonstrated": false,
+   "score_gain": 0.8
+  },
+  {
+   "name": "AWS",
+   "category": "Cloud & DevOps",
+   "importance": "required",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 3.3
+  },
+  {
+   "name": "CI/CD",
+   "category": "Cloud & DevOps",
+   "importance": "required",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 3.3
+  },
+  {
+   "name": "Docker",
+   "category": "Cloud & DevOps",
+   "importance": "required",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 3.3
+  },
+  {
+   "name": "Communication",
+   "category": "Soft Skills",
+   "importance": "required",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 1.7
+  },
+  {
+   "name": "Agile",
+   "category": "Tools",
+   "importance": "preferred",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 1.7
+  },
+  {
+   "name": "Hugging Face",
+   "category": "Data & ML",
+   "importance": "preferred",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 1.7
+  },
+  {
+   "name": "Kubernetes",
+   "category": "Cloud & DevOps",
+   "importance": "preferred",
+   "status": "missing",
+   "evidence": null,
+   "related_found": [],
+   "demonstrated": false,
+   "score_gain": 1.7
+  }
+ ],
+ "skill_counts": {
+  "matched": 7,
+  "partial": 4,
+  "missing": 7,
+  "total": 18,
+  "required_total": 14,
+  "required_matched": 7
+ },
+ "strengths": [
+  "Covers 7 required skills: Git, Machine Learning, Python, REST APIs, React....",
+  "Includes a projects section that shows hands-on work.",
+  "Most bullets open with clear action verbs.",
+  "Includes professional links such as GitHub or LinkedIn."
+ ],
+ "weaknesses": [
+  "Missing 4 required skills: AWS, CI/CD, Docker, Communication.",
+  "Few bullets quantify results.",
+  "Only 42% of important job keywords appear in the resume."
+ ],
+ "ats": {
+  "score": 63,
+  "keyword_coverage": 42,
+  "keywords": [
+   {
+    "keyword": "AWS",
+    "jd_count": 2,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "Docker",
+    "jd_count": 2,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "Machine Learning",
+    "jd_count": 2,
+    "resume_count": 5,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "Python",
+    "jd_count": 2,
+    "resume_count": 5,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "REST APIs",
+    "jd_count": 2,
+    "resume_count": 1,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "React",
+    "jd_count": 2,
+    "resume_count": 4,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "CI/CD",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "Communication",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "FastAPI",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "Git",
+    "jd_count": 1,
+    "resume_count": 5,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "PostgreSQL",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "SQL",
+    "jd_count": 1,
+    "resume_count": 3,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "Teamwork",
+    "jd_count": 1,
+    "resume_count": 1,
+    "present": true,
+    "importance": "high"
+   },
+   {
+    "keyword": "TypeScript",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "high"
+   },
+   {
+    "keyword": "Agile",
+    "jd_count": 2,
+    "resume_count": 0,
+    "present": false,
+    "importance": "medium"
+   },
+   {
+    "keyword": "LLMs & GenAI",
+    "jd_count": 2,
+    "resume_count": 0,
+    "present": false,
+    "importance": "medium"
+   },
+   {
+    "keyword": "Hugging Face",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "medium"
+   },
+   {
+    "keyword": "Kubernetes",
+    "jd_count": 1,
+    "resume_count": 0,
+    "present": false,
+    "importance": "medium"
+   }
+  ],
+  "missing_keywords": [
+   "AWS",
+   "Docker",
+   "CI/CD",
+   "Communication",
+   "FastAPI",
+   "PostgreSQL",
+   "TypeScript",
+   "Agile",
+   "LLMs & GenAI",
+   "Hugging Face",
+   "Kubernetes"
+  ],
+  "sections": [
+   {
+    "name": "Summary",
+    "present": true,
+    "tip": "A 2-3 line summary that names your target role helps both recruiters and ATS parsers."
+   },
+   {
+    "name": "Experience",
+    "present": true,
+    "tip": "Use a standard 'Experience' heading. Internships and freelance work count."
+   },
+   {
+    "name": "Projects",
+    "present": true,
+    "tip": "Projects are your strongest proof of skill when work experience is limited."
+   },
+   {
+    "name": "Education",
+    "present": true,
+    "tip": "Include your degree, institution and graduation year."
+   },
+   {
+    "name": "Skills",
+    "present": true,
+    "tip": "A dedicated skills section gives ATS software an easy keyword list."
+   },
+   {
+    "name": "Certifications",
+    "present": true,
+    "tip": "Optional, but relevant certificates add keyword coverage."
+   }
+  ],
+  "checks": [
+   {
+    "label": "Email address found",
+    "passed": true,
+    "detail": "Contact email detected."
+   },
+   {
+    "label": "Phone number found",
+    "passed": true,
+    "detail": "Phone number detected."
+   },
+   {
+    "label": "Professional links",
+    "passed": true,
+    "detail": "LinkedIn, GitHub or portfolio link detected."
+   },
+   {
+    "label": "Readable length",
+    "passed": true,
+    "detail": "294 words. Aim for roughly 300 to 900 words (one page for students)."
+   },
+   {
+    "label": "Uses bullet points",
+    "passed": true,
+    "detail": "13 bullet points detected. Bullets are easier for ATS to parse."
+   },
+   {
+    "label": "Standard section headings",
+    "passed": true,
+    "detail": "Headings such as Experience, Education, Skills and Projects parse most reliably."
+   },
+   {
+    "label": "Quantified achievements",
+    "passed": false,
+    "detail": "23% of bullets contain numbers. Aim for at least a third."
+   }
+  ]
+ },
+ "suggestions": [
+  {
+   "title": "Address the AWS gap",
+   "detail": "AWS is a required skill in this job description but does not appear in your resume. If you have genuinely used it (coursework, a project, an internship), add it with a concrete example. If not, build a small project and follow the learning roadmap before applying it to your resume.",
+   "priority": "high",
+   "category": "Skills"
+  },
+  {
+   "title": "Address the CI/CD gap",
+   "detail": "CI/CD is a required skill in this job description but does not appear in your resume. If you have genuinely used it (coursework, a project, an internship), add it with a concrete example. If not, build a small project and follow the learning roadmap before applying it to your resume.",
+   "priority": "high",
+   "category": "Skills"
+  },
+  {
+   "title": "Address the Docker gap",
+   "detail": "Docker is a required skill in this job description but does not appear in your resume. If you have genuinely used it (coursework, a project, an internship), add it with a concrete example. If not, build a small project and follow the learning roadmap before applying it to your resume.",
+   "priority": "high",
+   "category": "Skills"
+  },
+  {
+   "title": "Add measurable results to your bullets",
+   "detail": "Only 23% of your bullets include a number. Where true, add scale, speed, accuracy, users or time saved. If you do not have a metric, describe the concrete outcome instead.",
+   "priority": "high",
+   "category": "Impact"
+  },
+  {
+   "title": "Bridge Flask to FastAPI",
+   "detail": "You show Flask, which transfers to FastAPI. Mention the shared concepts you have used, and only claim FastAPI directly if you have worked with it.",
+   "priority": "medium",
+   "category": "Skills"
+  },
+  {
+   "title": "Bridge MySQL, SQL to PostgreSQL",
+   "detail": "You show MySQL, SQL, which transfers to PostgreSQL. Mention the shared concepts you have used, and only claim PostgreSQL directly if you have worked with it.",
+   "priority": "medium",
+   "category": "Skills"
+  }
+ ],
+ "rewrites": [
+  {
+   "original": "Worked on a Flask REST API for an internal inventory tool using Python and MySQL.",
+   "improved": "Contributed to a Flask REST API for an internal inventory tool using Python and MySQL, [add a real result, e.g. time saved, users, accuracy, or scale].",
+   "reason": "'Worked on' is vague. 'Contributed to' is accurate and reads as active.",
+   "needs_metric": true
+  },
+  {
+   "original": "Responsible for writing unit tests with pytest for the order module.",
+   "improved": "Wrote unit tests with pytest for the order module, [add a real result, e.g. time saved, users, accuracy, or scale].",
+   "reason": "'Responsible for' describes a duty. A direct verb shows what you actually did.",
+   "needs_metric": true
+  },
+  {
+   "original": "Helped debug slow SQL queries and added two indexes.",
+   "improved": "Contributed to debugging slow SQL queries and added two indexes, [add a real result, e.g. time saved, users, accuracy, or scale].",
+   "reason": "'Helped' understates your role. This keeps the meaning but sounds more active.",
+   "needs_metric": true
+  },
+  {
+   "original": "Used Git and GitHub pull requests to collaborate with a team of four developers.",
+   "improved": "Used Git and GitHub pull requests to collaborate with a team of four developers, [add a real result, e.g. time saved, users, accuracy, or scale].",
+   "reason": "Starts without a clear action verb. Lead with what you did, then the outcome.",
+   "needs_metric": true
+  },
+  {
+   "original": "Made a simple command-line interface for searching titles.",
+   "improved": "Made a simple command-line interface for searching titles, [add a real result, e.g. time saved, users, accuracy, or scale].",
+   "reason": "Starts without a clear action verb. Lead with what you did, then the outcome.",
+   "needs_metric": true
+  }
+ ],
+ "interview_questions": [
+  {
+   "question": "What is the difference between merge and rebase, and when would you use each?",
+   "category": "technical",
+   "difficulty": "easy",
+   "skill": "Git",
+   "why_asked": "Git is required for this role and appears on your resume.",
+   "answer_hint": "History shape, shared branches, conflicts."
+  },
+  {
+   "question": "How do you detect and handle overfitting?",
+   "category": "technical",
+   "difficulty": "medium",
+   "skill": "Machine Learning",
+   "why_asked": "Machine Learning is required for this role and appears on your resume.",
+   "answer_hint": "Train/validation split, regularisation, cross-validation, more data."
+  },
+  {
+   "question": "Explain the difference between a list, tuple, set and dict in Python, and when you would choose each.",
+   "category": "technical",
+   "difficulty": "easy",
+   "skill": "Python",
+   "why_asked": "Python is required for this role and appears on your resume.",
+   "answer_hint": "Cover mutability, ordering, lookup cost, and a real use case from your own project."
+  },
+  {
+   "question": "How do you design a REST API for pagination, filtering and consistent error responses?",
+   "category": "technical",
+   "difficulty": "medium",
+   "skill": "REST APIs",
+   "why_asked": "REST APIs is required for this role and appears on your resume.",
+   "answer_hint": "Query parameters, status codes, error schema, idempotency."
+  },
+  {
+   "question": "When does a React component re-render, and how would you prevent unnecessary renders?",
+   "category": "technical",
+   "difficulty": "medium",
+   "skill": "React",
+   "why_asked": "React is required for this role and appears on your resume.",
+   "answer_hint": "Cover state and props changes, memoisation, keys and state placement."
+  },
+  {
+   "question": "What is the difference between INNER JOIN and LEFT JOIN? Write a query to find users with no orders.",
+   "category": "technical",
+   "difficulty": "easy",
+   "skill": "SQL",
+   "why_asked": "SQL is required for this role and appears on your resume.",
+   "answer_hint": "Use LEFT JOIN with a NULL filter, or NOT EXISTS."
+  },
+  {
+   "question": "Which metrics would you use for an imbalanced classification problem and why?",
+   "category": "technical",
+   "difficulty": "hard",
+   "skill": "Machine Learning",
+   "why_asked": "Interviewers often probe depth in Machine Learning after a basic question.",
+   "answer_hint": "Precision, recall, F1, PR-AUC instead of accuracy."
+  },
+  {
+   "question": "Walk me through your project 'Campus Placement Predictor'. What problem did it solve, how is it built, and what would you change?",
+   "category": "project",
+   "difficulty": "medium",
+   "skill": null,
+   "why_asked": "Interviewers use projects to check ownership and depth.",
+   "answer_hint": "Use problem, approach, architecture, trade-offs, result. Be ready for 'why this tech?'"
+  },
+  {
+   "question": "Walk me through your project 'Expense Tracker Web App'. What problem did it solve, how is it built, and what would you change?",
+   "category": "project",
+   "difficulty": "medium",
+   "skill": null,
+   "why_asked": "Interviewers use projects to check ownership and depth.",
+   "answer_hint": "Use problem, approach, architecture, trade-offs, result. Be ready for 'why this tech?'"
+  },
+  {
+   "question": "This role uses FastAPI, which is not clearly on your resume. You have Flask, which is related. How would you get productive with it in your first month?",
+   "category": "gap",
+   "difficulty": "medium",
+   "skill": "FastAPI",
+   "why_asked": "FastAPI is a required skill that is missing or only partially shown.",
+   "answer_hint": "Be honest about your level, name transferable skills, and describe a concrete learning plan."
+  },
+  {
+   "question": "This role uses PostgreSQL, which is not clearly on your resume. You have MySQL, SQL, which is related. How would you get productive with it in your first month?",
+   "category": "gap",
+   "difficulty": "medium",
+   "skill": "PostgreSQL",
+   "why_asked": "PostgreSQL is a required skill that is missing or only partially shown.",
+   "answer_hint": "Be honest about your level, name transferable skills, and describe a concrete learning plan."
+  },
+  {
+   "question": "This role uses TypeScript, which is not clearly on your resume. You have JavaScript, which is related. How would you get productive with it in your first month?",
+   "category": "gap",
+   "difficulty": "medium",
+   "skill": "TypeScript",
+   "why_asked": "TypeScript is a required skill that is missing or only partially shown.",
+   "answer_hint": "Be honest about your level, name transferable skills, and describe a concrete learning plan."
+  },
+  {
+   "question": "Why are you interested in the Junior AI Full-Stack Engineer role, and which part of your background fits it best?",
+   "category": "behavioral",
+   "difficulty": "easy",
+   "skill": null,
+   "why_asked": "Checks motivation and self-awareness.",
+   "answer_hint": "Link two or three real strengths from your resume to the job's main responsibilities."
+  },
+  {
+   "question": "Describe a time a project did not go as planned. What did you do and what did you learn?",
+   "category": "behavioral",
+   "difficulty": "medium",
+   "skill": null,
+   "why_asked": "Tests resilience and communication.",
+   "answer_hint": "Use STAR. Focus on your actions and what you changed afterwards."
+  }
+ ],
+ "roadmap": {
+  "headline": "About 30 weeks at roughly 8 hours per week to close the main gaps. Start with CI/CD.",
+  "total_weeks": 30,
+  "hours_per_week": 8,
+  "phases": [
+   {
+    "name": "Phase 1: Close the critical gaps",
+    "focus": "Required skills that are missing from your resume.",
+    "weeks": 12,
+    "items": [
+     {
+      "skill": "CI/CD",
+      "priority": "high",
+      "estimated_weeks": 3,
+      "why": "Required skill that is missing from your resume. Closing this gap could add about 3.3 points to your match score.",
+      "steps": [
+       "Complete the beginner tutorial for CI/CD.",
+       "Deploy one existing project using CI/CD.",
+       "Document the setup so others can reproduce it."
+      ],
+      "resources": [
+       {
+        "title": "Official CI/CD documentation",
+        "url": "https://docs.github.com/en/actions"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Deploy one of your existing projects using CI/CD and document the pipeline in your README.",
+      "score_gain": 3.3
+     },
+     {
+      "skill": "Docker",
+      "priority": "high",
+      "estimated_weeks": 3,
+      "why": "Required skill that is missing from your resume. Closing this gap could add about 3.3 points to your match score.",
+      "steps": [
+       "Complete the beginner tutorial for Docker.",
+       "Deploy one existing project using Docker.",
+       "Document the setup so others can reproduce it."
+      ],
+      "resources": [
+       {
+        "title": "Official Docker documentation",
+        "url": "https://docs.docker.com/get-started/"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Deploy one of your existing projects using Docker and document the pipeline in your README.",
+      "score_gain": 3.3
+     },
+     {
+      "skill": "AWS",
+      "priority": "high",
+      "estimated_weeks": 6,
+      "why": "Required skill that is missing from your resume. Closing this gap could add about 3.3 points to your match score.",
+      "steps": [
+       "Complete the beginner tutorial for AWS.",
+       "Deploy one existing project using AWS.",
+       "Document the setup so others can reproduce it."
+      ],
+      "resources": [
+       {
+        "title": "Official AWS documentation",
+        "url": "https://aws.amazon.com/getting-started/"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Deploy one of your existing projects using AWS and document the pipeline in your README.",
+      "score_gain": 3.3
+     }
+    ]
+   },
+   {
+    "name": "Phase 2: Build supporting depth",
+    "focus": "Required skills you only partly show, and important missing extras.",
+    "weeks": 8,
+    "items": [
+     {
+      "skill": "FastAPI",
+      "priority": "medium",
+      "estimated_weeks": 2,
+      "why": "Required skill that is only partly shown on your resume. You already show Flask, so you can transfer some concepts. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Read the official FastAPI guide and run the examples.",
+       "Build a small API with validation, errors and tests.",
+       "Deploy it and describe the architecture in the README."
+      ],
+      "resources": [
+       {
+        "title": "Official FastAPI documentation",
+        "url": "https://fastapi.tiangolo.com/tutorial/"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Build a CRUD API with FastAPI, add authentication, input validation and automated tests, then deploy it.",
+      "score_gain": 1.7
+     },
+     {
+      "skill": "PostgreSQL",
+      "priority": "medium",
+      "estimated_weeks": 2,
+      "why": "Required skill that is only partly shown on your resume. You already show MySQL, SQL, so you can transfer some concepts. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Install PostgreSQL locally and practise core queries.",
+       "Model a real schema with keys and indexes.",
+       "Measure one query before and after adding an index."
+      ],
+      "resources": [
+       {
+        "title": "Official PostgreSQL documentation",
+        "url": "https://www.postgresql.org/docs/current/tutorial.html"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Design a schema for a small app, load sample data into PostgreSQL, and write queries with indexes you can explain.",
+      "score_gain": 1.7
+     },
+     {
+      "skill": "TypeScript",
+      "priority": "medium",
+      "estimated_weeks": 2,
+      "why": "Required skill that is only partly shown on your resume. You already show JavaScript, so you can transfer some concepts. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Work through the official tutorial for TypeScript.",
+       "Solve 20 to 30 practice problems using TypeScript.",
+       "Rebuild one earlier project in TypeScript and publish it."
+      ],
+      "resources": [
+       {
+        "title": "Official TypeScript documentation",
+        "url": "https://www.typescriptlang.org/docs/"
+       },
+       {
+        "title": "Practice problems on LeetCode",
+        "url": "https://leetcode.com/"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Rebuild a past project in TypeScript, then add unit tests and a short README that explains your design choices.",
+      "score_gain": 1.7
+     },
+     {
+      "skill": "Communication",
+      "priority": "medium",
+      "estimated_weeks": 2,
+      "why": "Required skill that is missing from your resume. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Pick one recent project and write the story using the STAR format.",
+       "Practise explaining it to a friend in under two minutes.",
+       "Collect feedback and refine it."
+      ],
+      "resources": [
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Lead a small project or study group, keep notes on decisions, and prepare two concrete stories to share.",
+      "score_gain": 1.7
+     }
+    ]
+   },
+   {
+    "name": "Phase 3: Stand out",
+    "focus": "Preferred skills that make your application more competitive.",
+    "weeks": 10,
+    "items": [
+     {
+      "skill": "Agile",
+      "priority": "low",
+      "estimated_weeks": 1,
+      "why": "Preferred skill that is missing from your resume. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Complete the quickstart for Agile.",
+       "Use it in a real project for two weeks.",
+       "Note the workflow you followed."
+      ],
+      "resources": [
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Use Agile on a team or personal project for two weeks and document your workflow.",
+      "score_gain": 1.7
+     },
+     {
+      "skill": "Hugging Face",
+      "priority": "low",
+      "estimated_weeks": 3,
+      "why": "Preferred skill that is missing from your resume. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Learn the fundamentals of Hugging Face with a guided course.",
+       "Complete one end-to-end project on a public dataset.",
+       "Write up the problem, method and results in a notebook."
+      ],
+      "resources": [
+       {
+        "title": "Official Hugging Face documentation",
+        "url": "https://huggingface.co/learn"
+       },
+       {
+        "title": "Kaggle Learn courses",
+        "url": "https://www.kaggle.com/learn"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Pick a Kaggle or public dataset and complete an end-to-end Hugging Face notebook with a clear problem statement and evaluation.",
+      "score_gain": 1.7
+     },
+     {
+      "skill": "Kubernetes",
+      "priority": "low",
+      "estimated_weeks": 6,
+      "why": "Preferred skill that is missing from your resume. Closing this gap could add about 1.7 points to your match score.",
+      "steps": [
+       "Complete the beginner tutorial for Kubernetes.",
+       "Deploy one existing project using Kubernetes.",
+       "Document the setup so others can reproduce it."
+      ],
+      "resources": [
+       {
+        "title": "Official Kubernetes documentation",
+        "url": "https://kubernetes.io/docs/tutorials/"
+       },
+       {
+        "title": "roadmap.sh learning paths",
+        "url": "https://roadmap.sh/"
+       }
+      ],
+      "project_idea": "Deploy one of your existing projects using Kubernetes and document the pipeline in your README.",
+      "score_gain": 1.7
+     }
+    ]
+   }
+  ]
+ },
+ "resume_stats": {
+  "words": 294,
+  "pages": 1,
+  "bullets": 13,
+  "sections_found": [
+   "summary",
+   "education",
+   "experience",
+   "projects",
+   "skills",
+   "certifications"
+  ],
+  "estimated_years": 0.4,
+  "metric_bullet_ratio": 0.23
+ },
+ "warnings": [
+  "Offline sample: this report was bundled with the app. Start the backend to analyse your own resume."
+ ]
+}

@@ -1,0 +1,21 @@
+# Render Blueprint: New > Blueprint > select this repository.
+services:
+  - type: web
+    name: careerlens-api
+    runtime: python
+    rootDir: backend
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: GEMINI_API_KEY
+        sync: false          # paste your key in the Render dashboard (optional: leave empty for demo mode)
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: GEMINI_TIMEOUT_SECONDS
+        value: 120
+      - key: ALLOWED_ORIGINS
+        sync: false          # e.g. https://your-app.vercel.app

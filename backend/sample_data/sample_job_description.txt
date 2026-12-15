@@ -1,0 +1,25 @@
+Job Title: Junior AI Full-Stack Engineer
+
+About the role
+We are a small product team building an AI-assisted analytics tool. You will work across the stack, shipping features end to end and helping us add machine learning to the product.
+
+Responsibilities
+- Build and maintain REST APIs using Python and FastAPI
+- Develop responsive user interfaces with React and TypeScript
+- Design and query relational databases such as PostgreSQL
+- Containerize services with Docker and deploy them on AWS
+- Set up CI/CD pipelines and write automated tests
+- Work with data scientists to integrate machine learning models into the product
+
+Requirements
+- Bachelor's degree in Computer Science or a related field
+- 1+ years of experience (internships and projects count)
+- Strong skills in Python, SQL and Git
+- Hands-on experience with React and REST APIs
+- Familiarity with Docker and cloud platforms such as AWS
+- Good communication and teamwork
+
+Nice to have
+- Experience with Kubernetes
+- Exposure to LLMs, prompt engineering or Hugging Face
+- Knowledge of Agile and Scrum practices
